@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: office-management
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/office_management
+    username: root
+    password: Faizan@3284621
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
